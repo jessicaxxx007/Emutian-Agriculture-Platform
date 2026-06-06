@@ -1,0 +1,8 @@
+
+bin/
+*.class
+.idea/
+.vscode/
+.DS_Store
+pycharm64.lnk
+.classpath
